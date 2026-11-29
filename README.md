@@ -1,6 +1,6 @@
 <div align="center">
   <img src="https://github.com/Farmer-Nation/Mentaur/blob/main/mentaur-logo.png?raw=true" alt="Mentaur logo" width="110" />
-  <h1>Mentaur</h1>
+  <h1>Mentaur (Hack-Nation 7 MIT Hub)</h1>
   <p><strong>Screen-aware AI apprenticeship platform built with Node.js, Supabase, Claude, and ElevenLabs.</strong></p>
   <p>
     Because every great human deserves their other half.
