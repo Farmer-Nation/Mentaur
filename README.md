@@ -4,7 +4,7 @@
   <p><strong>Screen-aware AI apprenticeship platform built with Node.js, Supabase, Claude, and ElevenLabs.</strong></p>
   <p>
     Because every great human deserves their other half.
-    </br></br>Try it out: https://hacknation-30mb.onrender.com/
+    </br></br>Live demo: https://hacknation-30mb.onrender.com | Source code: https://github.com/Farmer-Nation/Mentaur
   </p>
 </div>
 
